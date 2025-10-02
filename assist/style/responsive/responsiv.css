@@ -1,0 +1,75 @@
+@media (max-width: 992px) {
+
+    /* NAV */
+    #nav {
+        padding: 20px 0px !important;
+    }
+
+    #nav .mobile_menu {
+        color: #353535;
+    }
+
+
+    /* .offcanvas.show:not(.hiding),
+    .offcanvas.showing {
+        transform: none;
+        max-width: 80%;
+        
+    } */
+
+    .offcanvas.hiding,
+    .offcanvas.show,
+    .offcanvas.showing {
+        width: 80%;
+        max-width: 80%;
+    }
+
+    #hero .details_mobile {
+        text-align: center;
+        padding: 40px 10px;
+    }
+  #hero .details h6 {
+     
+      font-size: 20px;
+     
+  }
+    #hero .details h1 {
+        font-family: var(--second-family);
+        font-weight: 700;
+        font-size: 40px;
+        color: #353535;
+    }
+         #hero .details p {
+    
+             font-size: 18px;
+            padding: 15px 0px 20px 0px;
+    
+         }
+
+#hero .btns a:last-child {
+    
+    margin-left: 0px;
+    margin-top: 15px;
+}
+  #hero .social .icons {
+
+      margin-left: 0px;
+  }
+
+  #hero .social span a {
+     
+      margin-left: 0px;
+      margin: 5px;
+
+  }
+  #hero .container .mouse {
+    display: none;
+  }
+
+  #hero .social{
+    justify-content: center;
+    margin-top: 20px;
+  }
+
+    /* NAV END */
+}

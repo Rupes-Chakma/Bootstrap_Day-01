@@ -1,0 +1,158 @@
+:root {
+    --font-family: "Poppins", sans-serif;
+    --second-family: "PT Sans", sans-serif;
+    --third-family: "Potta One", sans-serif;
+}
+
+body {
+    font-family: var(--font-family);
+}
+
+/* NAVBAR */
+#nav ul li a {
+
+    text-transform: uppercase;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 200%;
+    color: #353535;
+    margin: 23px 18px;
+    position: relative;
+}
+
+#nav ul li a::before {
+
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background-color: #353535;
+    bottom: 0;
+    left: 0;
+    transition: 0.4s;
+    opacity: 0;
+    visibility: hidden;
+
+
+}
+
+#nav ul li a:hover::before {
+
+    visibility: visible;
+    width: 100%;
+    opacity: 1;
+}
+
+
+#hero .container {
+position: relative;
+}
+#hero .container .mouse a{
+    position: absolute;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-left: 45%;
+    color: #686868;
+}
+#hero .details h6 {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 24px;
+    color: #353535;
+}
+
+#hero .details h1 {
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 64px;
+    color: #353535;
+}
+
+#hero .details p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 180%;
+    color: #353535;
+    padding: 25px 0px 20px 0px;
+}
+
+#hero .btns a:first-child {
+    background-color: #fc0;
+    padding: 16px 45px;
+    display: inline-block;
+    border-radius: 20px;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 180%;
+    color: #fff;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    line-height: 0;
+}
+
+#hero .btns a:first-child span {
+    padding-left: 12px;
+    
+}
+
+
+#hero .btns a:last-child {
+    background-color: transparent;
+    padding: 16px 18px;
+    text-decoration: none;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 180%;
+    color: #353535;
+    border-radius: 20px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    line-height: 0;
+    outline: 1px solid #353535;
+    margin-left: 40px;
+}
+#hero .btns a:last-child span {
+    padding-left: 12px;
+    
+}
+#hero .social {
+    margin-top: 66px;
+    align-items: center;
+    display: flex;
+}
+#hero .social .follow {
+
+    font-family: var(--font-family);
+        font-weight: 500;
+        font-size: 22px;
+        line-height: 180%;
+        color: #353535;
+
+}
+    
+    #hero .social .icons{
+
+        margin-left: 42px;
+    }
+    #hero .social span a{
+        color: #000000;
+        background-color: #F4F3F3;
+        padding: 10px;
+        border-radius: 50%;
+        align-items: center;
+        line-height: 0;
+        display: inline-flex;
+        margin-left: 10px;
+        
+    }
+
+
+/* NAVBAR END */
